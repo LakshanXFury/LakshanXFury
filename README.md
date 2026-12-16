@@ -53,37 +53,55 @@ LLM systems are non-deterministic. Someone has to define "correct", catch regres
 
 ## 🧠 Tech Arsenal
 
-**Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Data & ML**
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
-
-**Testing & Automation**
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Robot Framework](https://img.shields.io/badge/Robot_Framework-000000?style=for-the-badge&logo=robot-framework&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-E65100?style=for-the-badge&logo=postman&logoColor=white)
-![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-
-**Backend & Data**
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**DevOps & Cloud**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td>
+      <img alt="Python" src="https://img.shields.io/badge/Python-1a1b26?style=flat-square&logo=python&logoColor=3776AB">
+      <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1a1b26?style=flat-square&logo=javascript&logoColor=F7DF1E">
+      <img alt="Java" src="https://img.shields.io/badge/Java-1a1b26?style=flat-square&logo=openjdk&logoColor=ED8B00">
+      <img alt="HTML5" src="https://img.shields.io/badge/HTML5-1a1b26?style=flat-square&logo=html5&logoColor=E34F26">
+      <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1a1b26?style=flat-square&logo=css3&logoColor=1572B6">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Data & ML</b></td>
+    <td>
+      <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-1a1b26?style=flat-square&logo=scikit-learn&logoColor=F7931E">
+      <img alt="Pandas" src="https://img.shields.io/badge/Pandas-1a1b26?style=flat-square&logo=pandas&logoColor=white">
+      <img alt="Seaborn" src="https://img.shields.io/badge/Seaborn-1a1b26?style=flat-square&logo=python&logoColor=4C72B0">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Testing & Automation</b></td>
+    <td>
+      <img alt="Selenium" src="https://img.shields.io/badge/Selenium-1a1b26?style=flat-square&logo=selenium&logoColor=43B02A">
+      <img alt="Playwright" src="https://img.shields.io/badge/Playwright-1a1b26?style=flat-square&logo=playwright&logoColor=2EAD33">
+      <img alt="Robot Framework" src="https://img.shields.io/badge/Robot_Framework-1a1b26?style=flat-square&logo=robotframework&logoColor=white">
+      <img alt="Postman" src="https://img.shields.io/badge/Postman-1a1b26?style=flat-square&logo=postman&logoColor=FF6C37">
+      <img alt="Salesforce" src="https://img.shields.io/badge/Salesforce-1a1b26?style=flat-square&logo=salesforce&logoColor=00A1E0">
+      <img alt="REST API" src="https://img.shields.io/badge/REST_API-1a1b26?style=flat-square&logo=fastapi&logoColor=009688">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend & Database</b></td>
+    <td>
+      <img alt="Spring" src="https://img.shields.io/badge/Spring-1a1b26?style=flat-square&logo=spring&logoColor=6DB33F">
+      <img alt=".NET" src="https://img.shields.io/badge/.NET-1a1b26?style=flat-square&logo=dotnet&logoColor=512BD4">
+      <img alt="MySQL" src="https://img.shields.io/badge/MySQL-1a1b26?style=flat-square&logo=mysql&logoColor=4479A1">
+    </td>
+  </tr>
+  <tr>
+    <td><b>DevOps & Cloud</b></td>
+    <td>
+      <img alt="Docker" src="https://img.shields.io/badge/Docker-1a1b26?style=flat-square&logo=docker&logoColor=2496ED">
+      <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-1a1b26?style=flat-square&logo=github-actions&logoColor=2088FF">
+      <img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-1a1b26?style=flat-square&logo=jenkins&logoColor=D24939">
+      <img alt="AWS" src="https://img.shields.io/badge/AWS-1a1b26?style=flat-square&logo=amazon-aws&logoColor=FF9900">
+      <img alt="Git" src="https://img.shields.io/badge/Git-1a1b26?style=flat-square&logo=git&logoColor=F05032">
+    </td>
+  </tr>
+</table>
 
 ---
 
