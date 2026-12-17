@@ -122,7 +122,7 @@ LLM systems are non-deterministic. Someone has to define "correct", catch regres
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[PLACEHOLDER: project name](https://github.com/LakshanXFury)** | [One line: what it does and why it matters] | `[stack]` |
+| **[Knowledge_Ops](https://github.com/LakshanXFury/Knowledge_Ops/)** | Self-correcting RAG agent that answers from your own documents, retries with a better query when they fall short, and falls back to live web research instead of guessing. | `LangGraph` `OpenAI Agents SDK` `Chroma` `MCP` `Streamlit` |
 | **[PLACEHOLDER: project name](https://github.com/LakshanXFury)** | [One line] | `[stack]` |
 | **[PLACEHOLDER: project name](https://github.com/LakshanXFury)** | [One line] | `[stack]` |
 
